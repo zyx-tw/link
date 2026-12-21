@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.0](https://github.com/zyx-tw/link/compare/v0.0.1...v0.1.0) (2026-12-21)
+
+
+### Features
+
+* **layout:** the zyx.tw frame standard from ui.zyx.tw ([#13](https://github.com/zyx-tw/link/issues/13)) ([03c00e0](https://github.com/zyx-tw/link/commit/03c00e0c5886d7fa5d5cf3f15718431921d3187e))
+
+
+### Bug fixes
+
+* **deps:** update next to 16.4.6 ([#15](https://github.com/zyx-tw/link/issues/15)) ([58dc1a7](https://github.com/zyx-tw/link/commit/58dc1a75803caf89ac2e7008d4cf27033d046dc0))
+
 ## [0.0.1](https://github.com/zyx-tw/link/compare/v0.0.1...v0.0.1) (2026-12-10)
 
 
